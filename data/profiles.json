@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27 23:05:01 JST",
+  "lastUpdated": "2026-12-28 03:03:46 JST",
   "profiles": [
     {
       "id": "001",
@@ -5002,7 +5002,7 @@
       "price": "0",
       "forwardSupport": false,
       "reverseSupport": true,
-      "notes": "順変換、シェイプキー未対応",
+      "notes": "順変換、シェイプキー未対応、アバター販売休止中",
       "avatarPrice": "6000",
       "onSale": false,
       "saleStartDate": "",
@@ -6159,7 +6159,7 @@
       "price": "0",
       "forwardSupport": true,
       "reverseSupport": false,
-      "notes": "公式対応予定",
+      "notes": "公式対応予定、アバター販売休止中",
       "avatarPrice": "6000",
       "onSale": false,
       "saleStartDate": "",
@@ -10818,7 +10818,7 @@
       "salePrice": "",
       "forwardSupport": true,
       "reverseSupport": true,
-      "notes": "",
+      "notes": "アバター販売休止中",
       "profileshopname": "伊ノ本飯店",
       "avatarshopname": "mio3io"
     },
@@ -14675,7 +14675,7 @@
       "salePrice": "",
       "forwardSupport": true,
       "reverseSupport": true,
-      "notes": "",
+      "notes": "アバター販売終了",
       "avatarshopname": "MITUBAのクローバー",
       "profileshopname": "GMF WORKS"
     },
@@ -19926,7 +19926,7 @@
       "salePrice": "",
       "forwardSupport": true,
       "reverseSupport": false,
-      "notes": ""
+      "notes": "アバター販売終了"
     },
     {
       "id": "700",
@@ -28394,7 +28394,7 @@
       "salePrice": "",
       "forwardSupport": true,
       "reverseSupport": true,
-      "notes": ""
+      "notes": "アバター販売休止中"
     },
     {
       "id": "990",
